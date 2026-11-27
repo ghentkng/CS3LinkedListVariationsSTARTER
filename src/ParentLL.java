@@ -1,6 +1,7 @@
 public class ParentLL {
 
     protected Node head;
+    int length;
 
     // Node represents each element of a linked list, containing the data and
     // pointer(s) to other node(s).
@@ -30,6 +31,7 @@ public class ParentLL {
 
     public void clear() {
         head = null;
+        length = 0;
     }
 
     // This print will trigger if the data structure does not have

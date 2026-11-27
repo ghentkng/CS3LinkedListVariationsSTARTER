@@ -1,55 +1,41 @@
 public class CDoublyLL extends ParentLL {
 
     public void add(int index, String info) {
-        // If the list is currently empty
 
-        try {
+        //TODO: YOUR CODE HERE
 
-            //TODO: YOUR CODE HERE
+        // Special case: If the list is currently empty
+       
+        // Special case: If adding to the front
+        
+        // Loop up to the appropriate element
 
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " invalid index provided: add(" + index
-                    + ", \"" + info + "\")\u001B[30m");
-        }
+        //Add in the element
     }
 
     public void remove(int index) {
 
-        try {
+        //TODO: YOUR CODE HERE
 
-            //TODO: YOUR CODE HERE
+        //Special case: If there's only 1 item in the list
+        
+        //Special case: If removing the first node
+         
+        // Loop up to the appropriate element
 
-
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " invalid index provided: remove(" + index
-                    + ")\u001B[30m");
-        }
+        //Remove the element
     }
 
     public void printAll() {
 
-        try {
-            
-            //TODO: YOUR CODE HERE
-
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " something went wrong in print()\u001B[30m");
-        }
+        //TODO: YOUR CODE HERE
 
     }
 
     public void revPrintAll() {
 
-        try {
+        //TODO: YOUR CODE HERE
 
-            //TODO: YOUR CODE HERE
-
-
-        } catch (Exception e) {
-            System.out.println(
-                    "\u001B[31m" + this.getClass().getName() + " something went wrong in revprint()\u001B[30m");
-
-        }
     }
 
 }

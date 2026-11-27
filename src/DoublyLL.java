@@ -2,49 +2,43 @@ public class DoublyLL extends ParentLL {
 
     public void add(int index, String info) {
 
-        try {
-                        //TODO: YOUR CODE HERE
+        //TODO : YOUR CODE HERE
+            
+        // Special case: if adding to an empty list
 
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " invalid index provided: add(" + index
-                    + ", \"" + info + "\")\u001B[30m");
-        }
+        // Special case: if adding to the front
+        
+        // Loop up to correct spot
+
+        // Special case: if adding to end
+
+        // Add in element
+            
     }
 
     public void remove(int index) {
 
-        try {
+        //TODO: YOUR CODE HERE
 
-                        //TODO: YOUR CODE HERE
+        // Special case: if removing the first node
 
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " invalid index provided: remove(" + index
-                    + ")\u001B[30m");
-        }
+        // Loop up to the appropriate element
+
+        // Special case: if removing the last node
+        
+        // Remove the element
+
     }
 
     public void printAll() {
-        try{
-                        //TODO: YOUR CODE HERE
 
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " something went wrong in print()\u001B[30m");
-
-        }
+        //TODO: YOUR CODE HERE
 
     }
 
     public void revPrintAll() {
 
-        try {
-                        //TODO: YOUR CODE HERE
-
-        } catch (Exception e) {
-            System.out.println(
-                    "\u001B[31m" + this.getClass().getName() + " something went wrong in revprint()\u001B[30m");
-
-        }
-
+        //TODO: YOUR CODE HERE
     }
 
 }

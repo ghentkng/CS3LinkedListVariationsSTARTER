@@ -2,39 +2,38 @@ public class SinglyLL extends ParentLL {
 
     public void add(int index, String info) {
 
-        try {
+        //TODO: YOUR CODE HERE
 
-                        //TODO: YOUR CODE HERE
+        // Special case: if LL is empty
 
 
+        // Special case: if adding to the front
 
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " invalid index provided: add(" + index
-                    + ", \"" + info + "\")\u001B[30m");
-        }
+
+        // Loop up to the appropriate element
+        
+
+        // Special case: if adding at the end
+        
+
+        // Insert the new node
+
     }
 
     public void remove(int index) {
 
-        try {
+        //TODO: YOUR CODE HERE
 
-            //TODO: YOUR CODE HERE
+        // Special case: if removing the first node
 
-
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " invalid index provided: remove(" + index
-                    + ")\u001B[30m");
-        }
+        // Loop up to the appropriate element
+            
     }
 
     public void printAll() {
-        try {
-                            //TODO: YOUR CODE HERE
 
+        //TODO: YOUR CODE HERE
 
-        } catch (Exception e) {
-            System.out.println("\u001B[31m" + this.getClass().getName() + " something went wrong in print()\u001B[30m");
-        }
 
     }
 
